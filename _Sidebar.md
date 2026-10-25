@@ -1,16 +1,13 @@
-**[Strona główna](Home)**
+**[[Home]]**
 
 ### Projekt
-- [Cel i zakres projektu](Cel-i-zakres)
-- [Zespół i zasady współpracy](Zespol-i-zasady)
-- [Wymagania](Wymagania)
-- [Plan prac](Plan-prac)
-- [Projekt rozwiązania](Projekt-rozwiazania)
+- [[Cele i zakres projektu]]
+- [[Zespół i zasady]]
+- [[Wymagania]]
+- [[Plan prac]]
+- [[Projekt rozwiązania]]
 
-### Zespół
-- [Spotkania i decyzje](Spotkania-i-decyzje)
-- [Testy i odbiór](Testy-i-odbior)
-- [Dokumenty i materiały](Dokumenty-i-materialy)
-
-### Linki
-- [Jira (PZ)](https://leppniz.atlassian.net/jira/for-you?tab=recommendedActions)
+### Zespół i jakość
+- [[Rejestr decyzji]]
+- [[Testy i odbiór]]
+- [[Dokumenty i materiały]]
