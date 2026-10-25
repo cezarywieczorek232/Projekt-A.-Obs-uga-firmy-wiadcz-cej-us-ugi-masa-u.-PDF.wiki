@@ -5,7 +5,7 @@
 
 ## Wymagania funkcjonalne
 Prowadzimy je w Jirze jako historyjki z kryteriami akceptacji (jedno źródło prawdy):
-- Lista wszystkich historyjek: https://stu-team-slxhmib1.atlassian.net/jira/software/projects/PZ/boards/3
+- Lista wszystkich historyjek: https://leppniz.atlassian.net/jira/software/projects/SCRUM/boards/1/timeline
 - Główne obszary: PZ-2 (konta i oferta), PZ-3 (grafik i dostępność), PZ-4 (rezerwacja wizyt)
 
 ## Wymagania pozafunkcjonalne
