@@ -9,15 +9,15 @@ System wspierający salon masażu: klienci rezerwują wizyty online, masażyści
 ## Zespół
 | Imię i nazwisko | Rola wiodąca | Backup |
 |---|---|---|
-| Dariusz Bodzęta | Przedstawiciel klienta | Koordynator projektu |
-| Arsen Drahomeretskyi | Koordynator projektu | Przedstawiciel klienta |
-| Bartek Kuczyński | Analityk i projektant rozwiązań | Programista backendu |
-| Cezary Korenczuk | Programista backendu | DevOps |
-| Tomasz Banaszek | Programista interfejsu użytkownika | Tester automatyczny |
-| Maciej Krysiński | Tester automatyczny | Analityk i projektant rozwiązań |
-| Maksymilian Kiedrowski | Tester manualny | Programista backendu |
-| Mikołaj Ćwikła | DevOps | Tester manualny |
-| Cezary Wieczorek | Programista backendu | Programista interfejsu użytkownika |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
 
 ## Linki
 - Jira: https://leppniz.atlassian.net/jira/software/projects/SCRUM/boards/1/timeline
