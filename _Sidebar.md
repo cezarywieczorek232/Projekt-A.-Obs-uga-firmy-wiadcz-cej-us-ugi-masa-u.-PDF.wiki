@@ -13,5 +13,4 @@
 - [Dokumenty i materiały](Dokumenty-i-materialy)
 
 ### Linki
-- [Jira (PZ)](https://stu-team-slxhmib1.atlassian.net/jira/software/projects/PZ/boards/3)
-- [Repozytorium](../../)
+- [Jira (PZ)](https://leppniz.atlassian.net/jira/for-you?tab=recommendedActions)
