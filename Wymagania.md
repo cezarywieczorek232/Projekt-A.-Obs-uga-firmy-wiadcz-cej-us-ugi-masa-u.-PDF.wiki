@@ -1,5 +1,3 @@
-# Wymagania
-
 **Przeznaczenie strony:** wymagania pozafunkcjonalne i odnośniki do wymagań funkcjonalnych w Jirze.
 **Odpowiedzialny za aktualizację:** Analityk i projektant rozwiązań
 
