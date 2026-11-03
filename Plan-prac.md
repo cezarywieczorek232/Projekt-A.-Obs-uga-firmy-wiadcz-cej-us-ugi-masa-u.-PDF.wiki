@@ -1,23 +1,20 @@
-# Plan prac
+**Przeznaczenie strony:** podejście do planowania i odnośnik do backlogu w Jirze.
+**Odpowiedzialny za aktualizację:** Koordynator projektu
 
-**Przeznaczenie strony:** harmonogram, kamienie milowe i odnośniki do backlogu w Jirze.
-**Odpowiedzialny za aktualizację:** [imię i nazwisko]
+## Backlog, sprinty i zadania
+Szczegóły (zakres sprintów, statusy, osoby, szacunki) są wyłącznie w Jirze, żeby nie utrzymywać dwóch wersji:
+https://leppniz.atlassian.net/jira/software/projects/SCRUM/boards/1
 
-## Backlog i sprinty
-Szczegóły zadań, statusy i osoby są w Jirze (jedno źródło prawdy):
-- Tablica: https://leppniz.atlassian.net/jira/software/projects/SCRUM/boards/1?filter=&groupBy=none
+## Obszary prac (epiki)
+Baza danych i środowisko, rezerwacja i obsługa wizyt, zarządzanie ofertą usług, zarządzanie klientami i kontami. Płatności są odłożone poza wersję 1.
 
-## Epiki
-- PZ-1 Infrastruktura i środowisko
-- PZ-2 Konta i oferta salonu
-- PZ-3 Grafik i dostępność
-- PZ-4 Rezerwacja wizyt
-
-## Kolejność i zależności
-1. Epik PZ-1 (środowisko i baza) blokuje pozostałe
-2. Konta i oferta, potem dostępność
-3. Rezerwacja wizyt po ich ukończeniu
-4. Odwołanie wizyty i podgląd grafiku w drugim sprincie
+## Cele sprintów
+- Sprint 0: gotowa baza danych i środowisko
+- Sprint 1: klient widzi dostępne terminy i może zarezerwować wizytę
+- Kolejne sprinty: potwierdzenie rezerwacji i obsługa wizyt przez pracownika
 
 ## Organizacja pracy
-[sprinty lub tablica ciągła, długość i rytm przeglądu: do uzupełnienia]
+Sprinty trwają około miesiąca ze względu na studia zaoczne. Przegląd postępów odbywa się na koniec sprintu.
+
+## Zależności
+Baza danych powstaje przed funkcjami, a przeglądanie terminów przed rezerwacją.
