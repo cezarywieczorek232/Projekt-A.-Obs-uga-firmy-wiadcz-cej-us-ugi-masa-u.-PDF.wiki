@@ -2,12 +2,12 @@
 **Odpowiedzialny za aktualizację:** Koordynator projektu
 
 ## Role i odpowiedzialności
-Skład osobowy jest w Jirze. Role: przedstawiciel klienta, koordynator projektu, analityk i projektant rozwiązań, programiści backendu, programista interfejsu użytkownika, tester automatyczny, tester manualny, DevOps. Każda rola ma wyznaczonego zastępcę.
+Skład osobowy jest w Jirze. Role: przedstawiciel klienta, koordynator projektu, analityk i projektant rozwiązań, programiści backendu, programista interfejsu użytkownika, tester automatyczny, tester manualny, DevOps. Każda rola ma wyznaczonego zastępcę. Podział odpowiedzialności jest ustalany na warsztacie zespołu (decyzja nr 5) i zostanie uzupełniony poniżej.
 
 | Obszar | Rola odpowiedzialna | Zastępstwo |
 |---|---|---|
-| Administracja Jirą i środowiskiem | DevOps | Programista backendu |
-| Porządkowanie wymagań i backlogu | Analityk i projektant rozwiązań | Tester automatyczny |
+| Administracja Jirą i środowiskiem | [do ustalenia] | [do ustalenia] |
+| Porządkowanie wymagań i backlogu | [do ustalenia] | [do ustalenia] |
 | Aktualizacja dokumentacji (wiki) | [do ustalenia] | [do ustalenia] |
 
 ## Sposób pracy
