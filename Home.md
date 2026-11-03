@@ -1,5 +1,3 @@
-# Obsługa firmy świadczącej usługi masażu
-
 **Przeznaczenie strony:** punkt startowy dokumentacji projektu zespołowego.
 **Odpowiedzialny za aktualizację:** Koordynator projektu
 
