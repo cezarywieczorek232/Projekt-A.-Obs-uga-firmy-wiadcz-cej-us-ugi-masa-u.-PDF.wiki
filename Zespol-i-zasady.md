@@ -1,5 +1,3 @@
-# Zespół i zasady współpracy
-
 **Przeznaczenie strony:** role, odpowiedzialności, komunikacja i zasady pracy z zadaniami.
 **Odpowiedzialny za aktualizację:** Koordynator projektu
 
