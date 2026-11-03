@@ -1,5 +1,3 @@
-# Projekt rozwiązania
-
 **Przeznaczenie strony:** architektura, model danych, interfejsy i integracje.
 **Odpowiedzialny za aktualizację:** Programista backendu
 
