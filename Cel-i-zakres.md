@@ -1,5 +1,3 @@
-# Cel i zakres projektu
-
 **Przeznaczenie strony:** opis problemu, odbiorców, celów i granic projektu.
 **Odpowiedzialny za aktualizację:** Analityk i projektant rozwiązań
 
