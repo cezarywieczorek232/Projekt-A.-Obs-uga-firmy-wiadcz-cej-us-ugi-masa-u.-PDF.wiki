@@ -1,26 +1,18 @@
-# Projekt A: Obsługa firmy świadczącej usługi masażu
+# Obsługa firmy świadczącej usługi masażu
 
 **Przeznaczenie strony:** punkt startowy dokumentacji projektu zespołowego.
-**Odpowiedzialny za aktualizację:** [imię i nazwisko]
+**Odpowiedzialny za aktualizację:** Koordynator projektu
 
 ## Opis
-System wspierający salon masażu: klienci rezerwują wizyty online, masażyści zarządzają dostępnością i grafikiem, administrator zarządza ofertą usług.
+System wspierający salon masażu: klienci rezerwują wizyty online, pracownicy zarządzają dostępnością i grafikiem, administrator zarządza ofertą usług.
 
 ## Zespół
-| Imię i nazwisko | Rola wiodąca | Backup |
-|---|---|---|
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
+Projekt realizuje zespół 9 osób. Skład osobowy i przypisania zadań znajdują się w Jirze, a lista imienna została przekazana prowadzącemu w zgłoszeniu.
+
+Role w projekcie: przedstawiciel klienta, koordynator projektu, analityk i projektant rozwiązań, programiści backendu, programista interfejsu użytkownika, tester automatyczny, tester manualny, DevOps. Każda rola ma wyznaczonego zastępcę. Szczegóły na stronie Zespol i zasady.
 
 ## Linki
-- Jira: https://leppniz.atlassian.net/jira/software/projects/SCRUM/boards/1/timeline
+- Jira (backlog i sprinty): https://leppniz.atlassian.net/jira/software/projects/SCRUM/boards/1
 
 ## Spis dokumentacji
-Zobacz pasek boczny: cel i zakres, zespół i zasady, wymagania, plan prac, projekt rozwiązania, spotkania i decyzje, testy i odbiór, dokumenty i materiały.
+Cel i zakres, Zespol i zasady, Wymagania, Plan prac, Projekt rozwiazania, Rejestr decyzji, Testy i odbior, Dokumenty i materialy (zobacz pasek boczny).
