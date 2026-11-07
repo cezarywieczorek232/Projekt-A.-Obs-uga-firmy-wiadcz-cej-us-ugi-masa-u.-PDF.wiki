@@ -20,4 +20,4 @@
 | | | | | |
 
 ## Zgłoszone błędy
-Błędy są śledzone w Jirze (typ Błąd): [link do listy lub filtru błędów]
+Błędy są śledzone w Jirze (typ Błąd): [[link do listy lub filtru błędów]](https://leppniz.atlassian.net/jira/software/projects/SCRUM/list/VZ4a9am?jql=project%20%3D%20SCRUM%20AND%20type%20%3D%20B%C5%82%C4%85d%20ORDER%20BY%20cf%5B10019%5D%20ASC)
