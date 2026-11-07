@@ -11,7 +11,7 @@ Skład osobowy jest w Jirze. Role: przedstawiciel klienta, koordynator projektu,
 | Aktualizacja dokumentacji (wiki) | [do ustalenia] | [do ustalenia] |
 
 ## Sposób pracy
-- Sprinty, każdy około miesiąca. Studiujemy zaocznie, więc większość pracy wykonujemy w weekendy i po pracy, a krótszy sprint nie byłby domykany.
+- Sprinty, każdy około 2 tygodni. Studiujemy zaocznie, więc większość pracy wykonujemy w weekendy i po pracy, a krótszy sprint nie byłby domykany.
 - Planowanie na początku sprintu, przegląd postępów na jego końcu.
 - Komunikacja: [kanał i dzień cotygodniowego spotkania].
 
