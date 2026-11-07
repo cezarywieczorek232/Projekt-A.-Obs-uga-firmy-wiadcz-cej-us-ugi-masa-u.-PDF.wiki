@@ -14,7 +14,7 @@ Baza danych i środowisko, rezerwacja i obsługa wizyt, zarządzanie ofertą us�
 - Kolejne sprinty: potwierdzenie rezerwacji i obsługa wizyt przez pracownika
 
 ## Organizacja pracy
-Sprinty trwają około miesiąca ze względu na studia zaoczne. Przegląd postępów odbywa się na koniec sprintu.
+Sprinty trwają około 2 tygodni ze względu na studia zaoczne. Przegląd postępów odbywa się na koniec sprintu.
 
 ## Zależności
 Baza danych powstaje przed funkcjami, a przeglądanie terminów przed rezerwacją.
