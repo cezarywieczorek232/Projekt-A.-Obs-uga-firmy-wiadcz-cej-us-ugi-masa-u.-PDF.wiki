@@ -13,4 +13,4 @@ Role w projekcie: przedstawiciel klienta, koordynator projektu, analityk i proje
 - Jira (backlog i sprinty): https://leppniz.atlassian.net/jira/software/projects/SCRUM/boards/1
 
 ## Spis dokumentacji
-Cel i zakres, Zespol i zasady, Wymagania, Plan prac, Projekt rozwiazania, Rejestr decyzji, Testy i odbior, Dokumenty i materialy (zobacz pasek boczny).
+[[Cel i zakres]], [[Zespol i zasady]], [[Wymagania]], [[Plan prac]], [[Projekt rozwiazania]], [[Rejestr decyzji]], [[Testy i odbior]], [[Dokumenty i materialy]]
