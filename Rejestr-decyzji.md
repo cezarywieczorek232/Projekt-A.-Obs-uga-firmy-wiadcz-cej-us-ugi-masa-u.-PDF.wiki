@@ -3,7 +3,7 @@
 **Data warsztatu:** [uzupełnić]
 **Uczestnicy (9 osób):** [uzupełnić imiona i nazwiska]
 **Status:** wersja przed warsztatem (warianty to propozycje, wybór zapisujemy po spotkaniu)
-**Indywidualne komentarze:** w Jirze, epik "Warsztat decyzji" (https://leppniz.atlassian.net/browse/SCRUM-XX)
+**Indywidualne komentarze:** w Jirze, epik "Warsztat decyzji" (https://leppniz.atlassian.net/browse/SCRUM-35)
 
 ## Spis decyzji
 1. Sposób organizacji pracy
