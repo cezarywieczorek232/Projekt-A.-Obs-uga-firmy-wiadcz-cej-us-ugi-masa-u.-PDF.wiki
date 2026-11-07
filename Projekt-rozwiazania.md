@@ -31,3 +31,6 @@ Relacje: klient 1 do N rezerwacji, pracownik 1 do N rezerwacji i dostępności, 
 
 ## Integracje
 [brak w wersji 1 / do ustalenia]
+
+## Powiązane zgłoszenia w Jirze
+- SCRUM-7 (projekt struktury bazy danych): https://leppniz.atlassian.net/browse/SCRUM-7
